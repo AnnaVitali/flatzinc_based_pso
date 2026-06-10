@@ -164,9 +164,9 @@ checksum = "1d674e81391d1e1ab681a28d99df07927c6d4aa5b027d7da16ba32d1d21ecd99"
 
 [[package]]
 name = "flatzinc-serde"
-version = "0.4.4"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6326022851a9eb73445a7839835c8dfc45dbfda3b2bda0dcd07073401b1b072"
+checksum = "1b8a8cb0474b334bc21842e19d0c1d5380c76728a736a813b73259ad981d3e03"
 dependencies = [
  "rangelist",
  "serde",
@@ -422,9 +422,9 @@ dependencies = [
 
 [[package]]
 name = "rangelist"
-version = "0.4.0"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e2005c11e700bd122d87a5294e6753b4a4e85b99b8d6b97334ca2d8ecfd0e049"
+checksum = "f29e404ad93c4ca7067453de0924a82e1144adfdb4afd24fa15aeac91ca8e4c3"
 
 [[package]]
 name = "regex"
